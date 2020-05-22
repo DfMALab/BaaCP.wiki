@@ -1,0 +1,11 @@
+- Material _(MaterialPass)_
+  + Homogeneous
+  - Heterogeneous
+    - types
+- Object
+  - shape model
+- Product _(ProductPass)_
+  - Part
+  - Part Version
+  - Part View (Part/Assembly)
+- System
