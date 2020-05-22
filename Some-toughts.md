@@ -42,6 +42,7 @@ End of the node : ; | < > / ] } ) ( * & ^ % $ # @ ! ~
 <Conditional>
 
 Relation/Connection >- 1to1 -> >- 1toM ->> >>- MtoM ->>
+
 <> [] () {}
 
 Link/Edge/Vector (-1) - E -> (+1)
